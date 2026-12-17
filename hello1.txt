@@ -6,4 +6,6 @@ This is the 2nd line.
 
 4th Line added from local repo and Feature1 by pINKY
 5th line is added from Remote
-6th line 1
+
+6th line by feature1 and Demo branch
+

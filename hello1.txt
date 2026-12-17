@@ -4,5 +4,5 @@ This is the 2nd line.
 
 3rd line added in feature1
 
-4th Line added from local repo
+4th Line added from local repo and Feature1 by pINKY
 5th line is added from Remote
